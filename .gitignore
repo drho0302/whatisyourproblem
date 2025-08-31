@@ -1,0 +1,15 @@
+# Dependencies
+/node_modules
+/frontend/frontend/node_modules
+/backend/node_modules
+
+# Environment variables
+.env
+
+# Build output
+/frontend/frontend/dist
+/frontend/frontend/dist.zip
+
+# IDE specific
+.idea
+.vscode
